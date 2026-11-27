@@ -1,0 +1,20 @@
+# Build Maven et sources générées ANTLR 3
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Couverture de tests / rapports
+*.exec
+
+# Métadonnées IDE / éditeurs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Fichiers temporaires OS
+.DS_Store
+Thumbs.db
