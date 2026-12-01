@@ -1,4 +1,7 @@
-// $ANTLR 3.5.3 projet.g 2026-11-27 11:47:17
+// $ANTLR 3.5.3 projet.g 2026-12-01 15:36:03
+
+package compiler;
+
 
 import org.antlr.runtime.*;
 import java.util.Stack;
@@ -81,8 +84,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__29;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:2:7: ( '%' )
-			// projet.g:2:9: '%'
+			// projet.g:6:7: ( '%' )
+			// projet.g:6:9: '%'
 			{
 			match('%'); 
 			}
@@ -101,8 +104,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__30;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:3:7: ( '(' )
-			// projet.g:3:9: '('
+			// projet.g:7:7: ( '(' )
+			// projet.g:7:9: '('
 			{
 			match('('); 
 			}
@@ -121,8 +124,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__31;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:4:7: ( ')' )
-			// projet.g:4:9: ')'
+			// projet.g:8:7: ( ')' )
+			// projet.g:8:9: ')'
 			{
 			match(')'); 
 			}
@@ -141,8 +144,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__32;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:5:7: ( ',' )
-			// projet.g:5:9: ','
+			// projet.g:9:7: ( ',' )
+			// projet.g:9:9: ','
 			{
 			match(','); 
 			}
@@ -161,8 +164,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__33;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:6:7: ( ':' )
-			// projet.g:6:9: ':'
+			// projet.g:10:7: ( ':' )
+			// projet.g:10:9: ':'
 			{
 			match(':'); 
 			}
@@ -181,8 +184,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__34;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:7:7: ( ':=' )
-			// projet.g:7:9: ':='
+			// projet.g:11:7: ( ':=' )
+			// projet.g:11:9: ':='
 			{
 			match(":="); 
 
@@ -202,8 +205,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__35;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:8:7: ( ';' )
-			// projet.g:8:9: ';'
+			// projet.g:12:7: ( ';' )
+			// projet.g:12:9: ';'
 			{
 			match(';'); 
 			}
@@ -222,8 +225,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__36;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:9:7: ( '=?' )
-			// projet.g:9:9: '=?'
+			// projet.g:13:7: ( '=?' )
+			// projet.g:13:9: '=?'
 			{
 			match("=?"); 
 
@@ -243,8 +246,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__37;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:10:7: ( 'cons' )
-			// projet.g:10:9: 'cons'
+			// projet.g:14:7: ( 'cons' )
+			// projet.g:14:9: 'cons'
 			{
 			match("cons"); 
 
@@ -264,8 +267,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__38;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:11:7: ( 'do' )
-			// projet.g:11:9: 'do'
+			// projet.g:15:7: ( 'do' )
+			// projet.g:15:9: 'do'
 			{
 			match("do"); 
 
@@ -285,8 +288,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__39;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:12:7: ( 'else' )
-			// projet.g:12:9: 'else'
+			// projet.g:16:7: ( 'else' )
+			// projet.g:16:9: 'else'
 			{
 			match("else"); 
 
@@ -306,8 +309,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__40;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:13:7: ( 'fi' )
-			// projet.g:13:9: 'fi'
+			// projet.g:17:7: ( 'fi' )
+			// projet.g:17:9: 'fi'
 			{
 			match("fi"); 
 
@@ -327,8 +330,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__41;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:14:7: ( 'for' )
-			// projet.g:14:9: 'for'
+			// projet.g:18:7: ( 'for' )
+			// projet.g:18:9: 'for'
 			{
 			match("for"); 
 
@@ -348,8 +351,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__42;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:15:7: ( 'foreach' )
-			// projet.g:15:9: 'foreach'
+			// projet.g:19:7: ( 'foreach' )
+			// projet.g:19:9: 'foreach'
 			{
 			match("foreach"); 
 
@@ -369,8 +372,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__43;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:16:7: ( 'function' )
-			// projet.g:16:9: 'function'
+			// projet.g:20:7: ( 'function' )
+			// projet.g:20:9: 'function'
 			{
 			match("function"); 
 
@@ -390,8 +393,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__44;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:17:7: ( 'hd' )
-			// projet.g:17:9: 'hd'
+			// projet.g:21:7: ( 'hd' )
+			// projet.g:21:9: 'hd'
 			{
 			match("hd"); 
 
@@ -411,8 +414,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__45;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:18:7: ( 'if' )
-			// projet.g:18:9: 'if'
+			// projet.g:22:7: ( 'if' )
+			// projet.g:22:9: 'if'
 			{
 			match("if"); 
 
@@ -432,8 +435,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__46;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:19:7: ( 'in' )
-			// projet.g:19:9: 'in'
+			// projet.g:23:7: ( 'in' )
+			// projet.g:23:9: 'in'
 			{
 			match("in"); 
 
@@ -453,8 +456,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__47;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:20:7: ( 'list' )
-			// projet.g:20:9: 'list'
+			// projet.g:24:7: ( 'list' )
+			// projet.g:24:9: 'list'
 			{
 			match("list"); 
 
@@ -474,8 +477,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__48;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:21:7: ( 'nil' )
-			// projet.g:21:9: 'nil'
+			// projet.g:25:7: ( 'nil' )
+			// projet.g:25:9: 'nil'
 			{
 			match("nil"); 
 
@@ -495,8 +498,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__49;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:22:7: ( 'nop' )
-			// projet.g:22:9: 'nop'
+			// projet.g:26:7: ( 'nop' )
+			// projet.g:26:9: 'nop'
 			{
 			match("nop"); 
 
@@ -516,8 +519,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__50;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:23:7: ( 'od' )
-			// projet.g:23:9: 'od'
+			// projet.g:27:7: ( 'od' )
+			// projet.g:27:9: 'od'
 			{
 			match("od"); 
 
@@ -537,8 +540,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__51;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:24:7: ( 'read' )
-			// projet.g:24:9: 'read'
+			// projet.g:28:7: ( 'read' )
+			// projet.g:28:9: 'read'
 			{
 			match("read"); 
 
@@ -558,8 +561,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__52;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:25:7: ( 'then' )
-			// projet.g:25:9: 'then'
+			// projet.g:29:7: ( 'then' )
+			// projet.g:29:9: 'then'
 			{
 			match("then"); 
 
@@ -579,8 +582,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__53;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:26:7: ( 'tl' )
-			// projet.g:26:9: 'tl'
+			// projet.g:30:7: ( 'tl' )
+			// projet.g:30:9: 'tl'
 			{
 			match("tl"); 
 
@@ -600,8 +603,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__54;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:27:7: ( 'while' )
-			// projet.g:27:9: 'while'
+			// projet.g:31:7: ( 'while' )
+			// projet.g:31:9: 'while'
 			{
 			match("while"); 
 
@@ -621,8 +624,8 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = T__55;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:28:7: ( 'write' )
-			// projet.g:28:9: 'write'
+			// projet.g:32:7: ( 'write' )
+			// projet.g:32:9: 'write'
 			{
 			match("write"); 
 
@@ -642,10 +645,10 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = WS;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:86:5: ( ( ' ' | '\\t' | '\\r' | '\\n' )+ )
-			// projet.g:86:9: ( ' ' | '\\t' | '\\r' | '\\n' )+
+			// projet.g:94:5: ( ( ' ' | '\\t' | '\\r' | '\\n' )+ )
+			// projet.g:94:9: ( ' ' | '\\t' | '\\r' | '\\n' )+
 			{
-			// projet.g:86:9: ( ' ' | '\\t' | '\\r' | '\\n' )+
+			// projet.g:94:9: ( ' ' | '\\t' | '\\r' | '\\n' )+
 			int cnt1=0;
 			loop1:
 			while (true) {
@@ -695,12 +698,12 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = Variable;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:90:2: ( Maj ( Maj | Min | Dec )* ( '!' | '?' )? )
-			// projet.g:90:4: Maj ( Maj | Min | Dec )* ( '!' | '?' )?
+			// projet.g:98:2: ( Maj ( Maj | Min | Dec )* ( '!' | '?' )? )
+			// projet.g:98:4: Maj ( Maj | Min | Dec )* ( '!' | '?' )?
 			{
 			mMaj(); 
 
-			// projet.g:90:8: ( Maj | Min | Dec )*
+			// projet.g:98:8: ( Maj | Min | Dec )*
 			loop2:
 			while (true) {
 				int alt2=2;
@@ -729,7 +732,7 @@ public class projetLexer extends Lexer {
 				}
 			}
 
-			// projet.g:90:27: ( '!' | '?' )?
+			// projet.g:98:27: ( '!' | '?' )?
 			int alt3=2;
 			int LA3_0 = input.LA(1);
 			if ( (LA3_0=='!'||LA3_0=='?') ) {
@@ -768,12 +771,12 @@ public class projetLexer extends Lexer {
 		try {
 			int _type = Symbol;
 			int _channel = DEFAULT_TOKEN_CHANNEL;
-			// projet.g:93:2: ( Min ( Maj | Min | Dec )* ( '!' | '?' )? )
-			// projet.g:93:4: Min ( Maj | Min | Dec )* ( '!' | '?' )?
+			// projet.g:101:2: ( Min ( Maj | Min | Dec )* ( '!' | '?' )? )
+			// projet.g:101:4: Min ( Maj | Min | Dec )* ( '!' | '?' )?
 			{
 			mMin(); 
 
-			// projet.g:93:8: ( Maj | Min | Dec )*
+			// projet.g:101:8: ( Maj | Min | Dec )*
 			loop4:
 			while (true) {
 				int alt4=2;
@@ -802,7 +805,7 @@ public class projetLexer extends Lexer {
 				}
 			}
 
-			// projet.g:93:27: ( '!' | '?' )?
+			// projet.g:101:27: ( '!' | '?' )?
 			int alt5=2;
 			int LA5_0 = input.LA(1);
 			if ( (LA5_0=='!'||LA5_0=='?') ) {
@@ -839,7 +842,7 @@ public class projetLexer extends Lexer {
 	// $ANTLR start "Min"
 	public final void mMin() throws RecognitionException {
 		try {
-			// projet.g:97:2: ( 'a' .. 'z' )
+			// projet.g:105:2: ( 'a' .. 'z' )
 			// projet.g:
 			{
 			if ( (input.LA(1) >= 'a' && input.LA(1) <= 'z') ) {
@@ -862,7 +865,7 @@ public class projetLexer extends Lexer {
 	// $ANTLR start "Maj"
 	public final void mMaj() throws RecognitionException {
 		try {
-			// projet.g:100:2: ( 'A' .. 'Z' )
+			// projet.g:108:2: ( 'A' .. 'Z' )
 			// projet.g:
 			{
 			if ( (input.LA(1) >= 'A' && input.LA(1) <= 'Z') ) {
@@ -885,7 +888,7 @@ public class projetLexer extends Lexer {
 	// $ANTLR start "Dec"
 	public final void mDec() throws RecognitionException {
 		try {
-			// projet.g:103:2: ( '0' .. '9' )
+			// projet.g:111:2: ( '0' .. '9' )
 			// projet.g:
 			{
 			if ( (input.LA(1) >= '0' && input.LA(1) <= '9') ) {

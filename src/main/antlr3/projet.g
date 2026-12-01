@@ -27,6 +27,14 @@ tokens {
     VARS;
 }
 
+@header {
+package compiler;
+}
+
+@lexer::header {
+package compiler;
+}
+
 start 	:	 program;
 
 program
@@ -100,8 +108,4 @@ fragment Maj
 	:	'A' .. 'Z';
 	
 fragment Dec
-	:	'0' .. '9';
-	
-	
-
-	
+	:	'0' .. '9';	

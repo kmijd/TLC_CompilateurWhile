@@ -1,3 +1,7 @@
-C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\src\main\java\Main.java
+C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\src\main\java\compiler\FunctionInfo.java
+C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\src\main\java\compiler\Main.java
+C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\src\main\java\compiler\SymbolTable.java
+C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\src\main\java\compiler\SymbolTableBuilder.java
+C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\src\main\java\compiler\VariableInfo.java
 C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\target\generated-sources\antlr3\projetLexer.java
 C:\Cours\ESIR2\TLC\Compilateur\compilateur-while\target\generated-sources\antlr3\projetParser.java
